@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Jiya Kothari - Portfolio</title>
+        <style>
+            #contact {
+    background-color: #1a1a2e;
+    padding: 80px 200px;
+    margin-top: 50px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+            }
+            #projects {
+    background-color: #0f3460;
+    padding: 80px 200px;
+    margin-top: 50px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+            }
+                .projects-container {
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: center;
+                    gap: 20px;
+                }
+                    .project-card {
+                        background-color: #16213e;
+                        padding: 20px 40px;
+                        border-radius: 10px;
+                        color: white;
+                        width: 250px;
+                        text-align: left;
+                    }
+                    .project-card h3 {
+                        margin-top: 0;
+                    }
+                    .project-card .tech {
+                        font-size: 14px;
+                        color: #e8c547;
+                        margin-bottom: 15px;
+                    }
+            #about {
+    background-color: #1a1a2e;
+    padding: 80px 200px;
+    margin-top: 50px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+           #skills{
+    background-color: #16213e;
+    padding: 80px 200px;
+    margin-top: 50px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+           }
+           .skills-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+
+           }
+              .skill-card {
+                background-color: #0f3460;
+                padding: 20px 40px;
+                border-radius: 10px;
+                color: white;
+                font-size: 18px;
+                width: 150px;
+                text-align: center;
+              }
+
+            .btn{
+                display : inline-block;
+                margin-top: 30px;
+                padding : 12px 30px;
+                border :2px solid white;
+                color : white !important;
+                text-decoration: none;
+                font-size: 16px;
+                border-radius: 5px;
+                transition: all 0.3s ease;
+
+            }
+            .btn:hover{
+                background-color: #e8c547;
+                color: black !important;
+                border-color: #e8c547;
+            }
+            nav{
+                position : fixed;
+                top : 0;
+                width : 100%;
+                padding :20px 50px;
+                background-color: rgba(0,0,0,0.8);
+                display: flex;
+                justify-content: center;
+            }
+            nav a{
+                color: white;
+                text-decoration: none;
+                margin :0 25px;
+                font-size: 18px;
+                letter-spacing: 0.5px;
+            }
+            nav a:hover{
+                color : hotpink;
+            }
+            body {
+                background-color:black;
+                color: white;
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                text-align: center;
+                padding: 100px;
+            }
+        </style>
+    </head>
+    <body>
+        <nav>
+            <a href ="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <h1>Hi! I am Jiya Kothari</h1>
+        <p>Web Developer | BCA Final Year Student</p>
+        <a href ="#projects" class="btn">View my work</a> 
+       <section id="about" >
+        <h2>About me</h2>
+        <p>I am a BCA final year student at Medi-caps University, Indore. 
+    I love building websites and web applications. 
+    I am passionate about clean code and user-friendly design.</p>
+       </section>
+       <section id="skills">
+        <h2>Skills</h2>
+        <div class ="skills-container">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">Python</div>
+            <div class="skill-card">PHP</div>
+            <div class="skill-card">MySQL</div>
+            <div class="skill-card">Git</div>
+
+
+
+        </div>
+       </section>
+      <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects-container">
+
+        <div class="project-card">
+            <h3>Calculator</h3>
+            <p>A simple calculator built with Python.</p>
+            <p class="tech">Python</p>
+            <a href="#" class="btn">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Expense Tracker</h3>
+            <p>Track your daily expenses with ease.</p>
+            <p class="tech">Python · CSV · OOP</p>
+            <a href="#" class="btn">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>My personal portfolio — this website!</p>
+            <p class="tech">HTML · CSS · JavaScript</p>
+            <a href="#" class="btn">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Task Manager</h3>
+            <p>A full-stack task management web app.</p>
+            <p class="tech">PHP · MySQL · HTML · CSS</p>
+            <a href="#" class="btn">View Project</a>
+        </div>
+
+    </div>
+</section>
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Feel free to reach out for collaborations .</p>
+    <a href="mailto:kotharijiya83@gmail.com" class="btn">Send Email</a>
+
+</section>
+      </body>
+</html>
